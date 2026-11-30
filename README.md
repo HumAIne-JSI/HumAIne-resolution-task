@@ -1,5 +1,7 @@
 # IT Support Ticket Resolution System
 
+> **Proprietary software.** Copyright (c) 2025-2026 Jožef Stefan Institute. All rights reserved. The code is visible for transparency within the HumAIne project; no licence to use, copy, modify or distribute it is granted. See [LICENSE](LICENSE).
+
 An intelligent IT support system that uses Retrieval-Augmented Generation (RAG) to automatically generate contextually appropriate responses to support tickets.
 
 ## Features
@@ -231,7 +233,7 @@ Save a resolved ticket with edited response to knowledge base.
 
 ## License
 
-Proprietary - Internal use only
+Proprietary, all rights reserved (Jožef Stefan Institute). See [LICENSE](LICENSE).
 
 ## Authors
 
